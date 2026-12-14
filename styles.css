@@ -1,0 +1,98 @@
+#ana-legal-crm{--nav:#111a2b;--nav2:#1d2940;--gold:#c5a46d;--ink:#172033;--muted:#758096;--line:#e6eaf1;--bg:#f4f6fa;font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,Arial;color:var(--ink);background:var(--bg);min-height:850px;border-radius:16px;overflow:hidden}
+    #ana-legal-crm *{box-sizing:border-box}
+    #ana-legal-crm button,#ana-legal-crm input,#ana-legal-crm select,#ana-legal-crm textarea{font:inherit}
+    #ana-legal-crm button{cursor:pointer}
+    #ana-legal-crm .layout{display:flex;min-height:850px}
+    #ana-legal-crm .sidebar{width:238px;flex-shrink:0;background:var(--nav);color:#eaf0fb;padding:20px 14px;display:flex;flex-direction:column}
+    #ana-legal-crm .brand{display:flex;gap:10px;align-items:center;padding:5px 8px 24px}
+    #ana-legal-crm .brandmark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#d9bd8d,#9c7847);display:grid;place-items:center;color:#182033;font:900 22px Georgia}
+    #ana-legal-crm .brand strong{display:block;font:600 16px Georgia;letter-spacing:.3px}
+    #ana-legal-crm .brand small{color:#aeb9ca;font-size:9px;letter-spacing:1.6px}
+    #ana-legal-crm .navlabel{color:#7f8ba0;font-size:9px;font-weight:800;letter-spacing:1.5px;padding:12px 10px 6px}
+    #ana-legal-crm .navbtn{width:100%;border:0;background:transparent;color:#bdc7d7;padding:10px 11px;text-align:left;border-radius:9px;display:flex;align-items:center;gap:10px;margin:2px 0;font-size:12px}
+    #ana-legal-crm .navbtn:hover,#ana-legal-crm .navbtn.active{background:var(--nav2);color:white}
+    #ana-legal-crm .navbtn.active{box-shadow:inset 3px 0 var(--gold)}
+    #ana-legal-crm .navicon{width:18px;text-align:center;font-size:15px}
+    #ana-legal-crm .sidefoot{margin-top:auto;border-top:1px solid #2a3549;padding:15px 8px 0;color:#aeb9ca;font-size:10px}
+    #ana-legal-crm .workspace{flex:1;min-width:0}
+    #ana-legal-crm .topbar{height:62px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+    #ana-legal-crm .topbar input{border:1px solid var(--line);border-radius:8px;padding:8px 11px;max-width:230px;width:35%;font-size:12px}
+    #ana-legal-crm .content{padding:24px;max-width:1450px;margin:auto}
+    #ana-legal-crm .page{display:none}
+    #ana-legal-crm .page.active{display:block}
+    #ana-legal-crm .pagehead{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:19px}
+    #ana-legal-crm .eyebrow{font-size:9px;letter-spacing:1.7px;color:#9b8054;font-weight:800}
+    #ana-legal-crm h1{font:600 28px Georgia;margin:5px 0}
+    #ana-legal-crm h2{font:600 19px Georgia;margin:0}
+    #ana-legal-crm h3{font:600 16px Georgia;margin:0}
+    #ana-legal-crm .sub{color:var(--muted);font-size:12px}
+    #ana-legal-crm .actions{display:flex;gap:7px;flex-wrap:wrap}
+    #ana-legal-crm .btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:8px 11px;font-size:11px;font-weight:700}
+    #ana-legal-crm .btn:hover{border-color:var(--gold);transform:translateY(-1px)}
+    #ana-legal-crm .btn.primary{background:#17243a;color:white;border-color:#17243a}
+    #ana-legal-crm .btn.gold{background:var(--gold);border-color:var(--gold);color:#172033}
+    #ana-legal-crm .btn.danger{color:#a84950}
+    #ana-legal-crm .btn.tiny{padding:5px 7px;font-size:10px}
+    #ana-legal-crm .grid{display:grid;gap:13px}
+    #ana-legal-crm .stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:14px}
+    #ana-legal-crm .two{grid-template-columns:1.25fr 1fr}
+    #ana-legal-crm .card{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #1b27410b;min-width:0}
+    #ana-legal-crm .stat{padding:15px}
+    #ana-legal-crm .statlabel{font-size:11px;color:var(--muted)}
+    #ana-legal-crm .statnum{font:600 27px Georgia;margin:6px 0}
+    #ana-legal-crm .statfoot{font-size:10px;color:#19876a}
+    #ana-legal-crm .cardhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px}
+    #ana-legal-crm .cardbody{padding:15px 16px}
+    #ana-legal-crm .tablewrap{overflow:auto}
+    #ana-legal-crm table{border-collapse:collapse;width:100%;min-width:620px}
+    #ana-legal-crm th{text-align:left;color:#8791a3;font-size:9px;text-transform:uppercase;letter-spacing:.8px;padding:10px 12px;border-bottom:1px solid var(--line)}
+    #ana-legal-crm td{padding:11px 12px;border-bottom:1px solid #eef1f5;font-size:11px}
+    #ana-legal-crm tbody tr{cursor:pointer}
+    #ana-legal-crm tbody tr:hover{background:#f8f9fc}
+    #ana-legal-crm .caseid{font-weight:800;color:#354b75}
+    #ana-legal-crm .pill{display:inline-flex;padding:4px 7px;border-radius:30px;font-size:9px;font-weight:800;background:#edf1f8;color:#52617a}
+    #ana-legal-crm .pill.green{background:#e8f5ef;color:#187451}
+    #ana-legal-crm .pill.amber{background:#fbf2df;color:#98702d}
+    #ana-legal-crm .pill.red{background:#fbeaec;color:#a84950}
+    #ana-legal-crm .pill.blue{background:#eaf0ff;color:#4562bd}
+    #ana-legal-crm .quick{grid-template-columns:repeat(3,minmax(0,1fr))}
+    #ana-legal-crm .quick button{background:#fafbfd;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:left;color:var(--ink);min-height:82px}
+    #ana-legal-crm .quick button:hover{border-color:var(--gold);background:#fffdf9}
+    #ana-legal-crm .quick .qicon{display:block;font-size:20px;margin-bottom:5px}
+    #ana-legal-crm .quick b{font-size:11px;display:block}
+    #ana-legal-crm .quick small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
+    #ana-legal-crm .feeditem{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #eff1f5;align-items:flex-start}
+    #ana-legal-crm .feeditem:last-child{border:0}
+    #ana-legal-crm .feedicon{width:29px;height:29px;border-radius:8px;background:#f1f3f8;display:grid;place-items:center;flex-shrink:0}
+    #ana-legal-crm .feedmain{flex:1;min-width:0}
+    #ana-legal-crm .feedmain b{font-size:11px}
+    #ana-legal-crm .feedmain small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
+    #ana-legal-crm .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+    #ana-legal-crm .toolbar input,#ana-legal-crm .toolbar select{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:white;font-size:11px}
+    #ana-legal-crm .notice{background:#fff8e9;border:1px solid #f0dfb8;color:#7e6330;padding:10px 12px;border-radius:8px;font-size:10px;margin-bottom:13px}
+    #ana-legal-crm .empty{padding:24px;text-align:center;color:var(--muted);font-size:11px}
+    #ana-legal-crm .summary{background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:12px;font-size:11px;line-height:1.6}
+    #ana-legal-crm .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    #ana-legal-crm .kpis>div{background:#f7f8fb;border-radius:8px;padding:10px}
+    #ana-legal-crm .kpis b{display:block;font:600 17px Georgia}
+    #ana-legal-crm .kpis small{font-size:9px;color:var(--muted)}
+    #ana-legal-crm .bar{height:6px;background:#edf0f5;border-radius:9px;overflow:hidden;margin:5px 0 9px}
+    #ana-legal-crm .bar span{display:block;height:100%;background:var(--gold)}
+    #ana-legal-crm .modalback{position:fixed;inset:0;background:rgba(12,20,34,.62);z-index:999999;display:none;align-items:center;justify-content:center;padding:18px}
+    #ana-legal-crm .modalback.open{display:flex}
+    #ana-legal-crm .modal{background:#fff;border-radius:15px;width:min(820px,96vw);max-height:90vh;overflow:auto;box-shadow:0 25px 90px #0005}
+    #ana-legal-crm .modalhead{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fff;z-index:2}
+    #ana-legal-crm .modalhead small{display:block;color:var(--muted);font-size:9px;letter-spacing:1px;margin-bottom:3px}
+    #ana-legal-crm .modalhead h3{font:600 19px Georgia}
+    #ana-legal-crm .modalbody{padding:19px 20px}
+    #ana-legal-crm .modalfoot{padding:13px 20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;position:sticky;bottom:0;background:white}
+    #ana-legal-crm .formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+    #ana-legal-crm .field{margin-bottom:10px}
+    #ana-legal-crm .field label{display:block;font-size:9px;color:#69758a;text-transform:uppercase;letter-spacing:.8px;font-weight:800;margin-bottom:5px}
+    #ana-legal-crm .field input,#ana-legal-crm .field select,#ana-legal-crm .field textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 10px;background:#fff;color:var(--ink);font-size:11px}
+    #ana-legal-crm .field textarea{min-height:78px;resize:vertical}
+    #ana-legal-crm .toast{position:fixed;right:20px;bottom:20px;background:#17243a;color:#fff;padding:11px 15px;border-radius:9px;z-index:1000000;display:none;font-size:11px}
+    #ana-legal-crm .toast.show{display:block}
+    #ana-legal-crm .mobiletoggle{display:none}
+    @media(max-width:900px){#ana-legal-crm .sidebar{width:205px}#ana-legal-crm .stats{grid-template-columns:repeat(2,1fr)}#ana-legal-crm .two{grid-template-columns:1fr}}
+    @media(max-width:650px){#ana-legal-crm .layout{display:block}#ana-legal-crm .sidebar{display:none;width:100%}#ana-legal-crm .sidebar.mobileopen{display:block}#ana-legal-crm .mobiletoggle{display:inline-flex}#ana-legal-crm .content{padding:15px 11px}#ana-legal-crm .topbar{padding:0 12px}#ana-legal-crm .pagehead{display:block}#ana-legal-crm .pagehead .actions{margin-top:12px}#ana-legal-crm .quick{grid-template-columns:repeat(2,minmax(0,1fr))}#ana-legal-crm .formgrid{grid-template-columns:1fr}#ana-legal-crm h1{font-size:24px}}

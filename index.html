@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo interactiva de ANA LEGAL AI, CRM jurídico de demostración.">
+  <title>ANA LEGAL AI — CRM jurídico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section id="ana-legal-crm" class="ana-crm">
+
+  <div class="layout">
+    <aside class="sidebar" data-sidebar>
+      <div class="brand"><div class="brandmark">A</div><div><strong>ANA LEGAL AI</strong><small>LEGAL WORKSPACE</small></div></div>
+      <div class="navlabel">WORKSPACE</div>
+      <nav>
+        <button class="navbtn active" data-page="dashboard"><span class="navicon">◫</span> Panel general</button>
+        <button class="navbtn" data-page="cases"><span class="navicon">▤</span> Expedientes <span class="pill" style="margin-left:auto">10</span></button>
+        <button class="navbtn" data-page="clients"><span class="navicon">♙</span> Clientes</button>
+        <button class="navbtn" data-page="documents"><span class="navicon">▧</span> Documentos</button>
+        <button class="navbtn" data-page="emails"><span class="navicon">✉</span> Emails y comunicaciones</button>
+        <button class="navbtn" data-page="tasks"><span class="navicon">☑</span> Acciones pendientes</button>
+        <button class="navbtn" data-page="agenda"><span class="navicon">◷</span> Agenda y plazos</button>
+        <div class="navlabel">RECURSOS JURÍDICOS</div>
+        <button class="navbtn" data-page="sources"><span class="navicon">§</span> Normativa y jurisprudencia</button>
+        <button class="navbtn" data-page="reports"><span class="navicon">▥</span> Informes y escritos</button>
+      </nav>
+      <div class="sidefoot">DEMO · DATOS FICTICIOS<br><b style="color:#fff">Ana · Abogada</b><br>Entorno de demostración</div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div style="display:flex;align-items:center;gap:10px"><button class="btn mobiletoggle" data-action="toggle-nav">☰</button><span style="font-size:11px;color:var(--muted)">Workspace / <b data-crumb style="color:var(--ink)">Panel general</b></span></div>
+        <div style="display:flex;align-items:center;gap:9px"><input type="search" placeholder="Buscar expediente o cliente…" data-global-search><span class="pill blue">DEMO</span></div>
+      </header>
+
+      <div class="content">
+        <section class="page active" data-section="dashboard">
+          <div class="pagehead"><div><div class="eyebrow">LEGAL OPERATIONS · DEMO</div><h1>Buenos días, Ana.</h1><div class="sub">Visión global de cartera, tareas, comunicaciones y documentos.</div></div><div class="actions"><button class="btn" data-action="new-document">＋ Cargar documento</button><button class="btn primary" data-action="new-case">＋ Nuevo expediente</button></div></div>
+          <div class="grid stats">
+            <div class="card stat"><div class="statlabel">Expedientes totales</div><div class="statnum" data-stat="cases">10</div><div class="statfoot">Cartera simulada</div></div>
+            <div class="card stat"><div class="statlabel">Clientes</div><div class="statnum" data-stat="clients">10</div><div class="statfoot">Fichas de demostración</div></div>
+            <div class="card stat"><div class="statlabel">Emails pendientes</div><div class="statnum" data-stat="emails">4</div><div class="statfoot">Requieren seguimiento</div></div>
+            <div class="card stat"><div class="statlabel">Acciones abiertas</div><div class="statnum" data-stat="tasks">6</div><div class="statfoot">Tareas sin completar</div></div>
+          </div>
+          <div class="grid two">
+            <div class="card"><div class="cardhead"><h3>Expedientes recientes</h3><button class="btn tiny" data-page-link="cases">Ver todos →</button></div><div class="tablewrap"><table><thead><tr><th>Expediente</th><th>Cliente / asunto</th><th>Estado</th><th>Próxima fecha</th></tr></thead><tbody data-recent-cases></tbody></table></div></div>
+            <div class="card"><div class="cardhead"><h3>Accesos rápidos</h3><span class="pill blue">Interactivos</span></div><div class="cardbody"><div class="grid quick">
+              <button data-action="new-case"><span class="qicon">⚖️</span><b>Nuevo expediente</b><small>Crear ficha de asunto</small></button>
+              <button data-action="new-client"><span class="qicon">👤</span><b>Nuevo cliente</b><small>Registrar cliente</small></button>
+              <button data-action="new-document"><span class="qicon">📄</span><b>Cargar documento</b><small>Adjuntar archivo demo</small></button>
+              <button data-action="new-email"><span class="qicon">✉️</span><b>Registrar email</b><small>Seguimiento de respuesta</small></button>
+              <button data-action="new-task"><span class="qicon">☑️</span><b>Nueva acción</b><small>Crear tarea pendiente</small></button>
+              <button data-action="new-event"><span class="qicon">🗓️</span><b>Registrar plazo</b><small>Crear evento de agenda</small></button>
+              <button data-action="new-source"><span class="qicon">§</span><b>Añadir fuente</b><small>Norma o sentencia</small></button>
+              <button data-action="new-report"><span class="qicon">✍️</span><b>Crear informe</b><small>Generar borrador demo</small></button>
+              <button data-action="portfolio"><span class="qicon">▥</span><b>Resumen de cartera</b><small>Ver indicadores</small></button>
+            </div></div></div>
+          </div>
+          <div class="grid two" style="margin-top:13px">
+            <div class="card"><div class="cardhead"><h3>Acciones pendientes</h3><button class="btn tiny" data-page-link="tasks">Gestionar →</button></div><div class="cardbody" data-dashboard-tasks></div></div>
+            <div class="card"><div class="cardhead"><h3>Emails pendientes de respuesta</h3><button class="btn tiny" data-page-link="emails">Ver bandeja →</button></div><div class="cardbody" data-dashboard-emails></div></div>
+          </div>
+          <div class="grid two" style="margin-top:13px">
+            <div class="card"><div class="cardhead"><h3>Documentos próximos a caducar</h3><button class="btn tiny" data-page-link="documents">Ver documentos →</button></div><div class="cardbody" data-dashboard-docs></div></div>
+            <div class="card"><div class="cardhead"><h3>Resumen de cartera</h3><span class="pill amber">10 casos simulados</span></div><div class="cardbody" data-portfolio></div></div>
+          </div>
+        </section>
+
+        <section class="page" data-section="cases">
+          <div class="pagehead"><div><div class="eyebrow">GESTIÓN PROCESAL</div><h1>Expedientes</h1><div class="sub">Haz clic en cualquier expediente para abrir su ficha completa.</div></div><button class="btn primary" data-action="new-case">＋ Nuevo expediente</button></div>
+          <div class="toolbar"><input type="search" placeholder="Buscar expediente, cliente o asunto…" data-filter="cases"><select data-filter-status="cases"><option value="">Todos los estados</option><option>Activo</option><option>En revisión</option><option>Pendiente</option><option>Archivado</option></select><select data-filter-type="cases"><option value="">Todas las materias</option><option>Civil</option><option>Laboral</option><option>Mercantil</option><option>Administrativo</option></select></div>
+          <div class="card tablewrap"><table><thead><tr><th>Expediente</th><th>Cliente</th><th>Asunto</th><th>Juzgado / órgano</th><th>Materia</th><th>Estado</th><th>Próxima fecha</th></tr></thead><tbody data-case-rows></tbody></table></div>
+        </section>
+
+        <section class="page" data-section="clients">
+          <div class="pagehead"><div><div class="eyebrow">RELACIÓN PROFESIONAL</div><h1>Clientes</h1><div class="sub">Ficha de cliente, contactos y expedientes vinculados.</div></div><button class="btn primary" data-action="new-client">＋ Nuevo cliente</button></div>
+          <div class="toolbar"><input type="search" placeholder="Buscar cliente…" data-filter="clients"></div>
+          <div class="card tablewrap"><table><thead><tr><th>Cliente</th><th>ID</th><th>Tipo</th><th>Email</th><th>Expedientes</th><th>Estado</th></tr></thead><tbody data-client-rows></tbody></table></div>
+        </section>
+
+        <section class="page" data-section="documents">
+          <div class="pagehead"><div><div class="eyebrow">CENTRO DOCUMENTAL</div><h1>Documentos</h1><div class="sub">Adjuntos de demostración, clasificación y alertas de vigencia.</div></div><button class="btn primary" data-action="new-document">＋ Cargar documento</button></div>
+          <div class="notice">Los archivos seleccionados en esta demo solo se registran en la interfaz del navegador. No se suben a un servidor ni se conservan al cerrar la página.</div>
+          <div class="card"><div class="cardbody"><div class="toolbar"><input type="search" placeholder="Buscar documento…" data-filter="documents"><select data-filter-docs><option value="">Todos los documentos</option><option>Próximos a caducar</option></select></div><div data-document-list></div></div></div>
+        </section>
+
+        <section class="page" data-section="emails">
+          <div class="pagehead"><div><div class="eyebrow">COMUNICACIONES</div><h1>Emails y seguimiento</h1><div class="sub">Control de correos que esperan respuesta o actuación.</div></div><button class="btn primary" data-action="new-email">＋ Registrar email</button></div>
+          <div class="card"><div class="cardbody"><div data-email-list></div></div></div>
+        </section>
+
+        <section class="page" data-section="tasks">
+          <div class="pagehead"><div><div class="eyebrow">TRABAJO PENDIENTE</div><h1>Acciones pendientes</h1><div class="sub">Tareas por expediente, prioridad, responsable y fecha objetivo.</div></div><button class="btn primary" data-action="new-task">＋ Nueva acción</button></div>
+          <div class="card"><div class="cardbody"><div data-task-list></div></div></div>
+        </section>
+
+        <section class="page" data-section="agenda">
+          <div class="pagehead"><div><div class="eyebrow">CONTROL PROCESAL</div><h1>Agenda y plazos</h1><div class="sub">Señalamientos, vencimientos, reuniones y recordatorios simulados.</div></div><button class="btn primary" data-action="new-event">＋ Añadir evento</button></div>
+          <div class="card"><div class="cardbody"><div data-event-list></div></div></div>
+        </section>
+
+        <section class="page" data-section="sources">
+          <div class="pagehead"><div><div class="eyebrow">FUENTES DEL DERECHO</div><h1>Normativa y jurisprudencia</h1><div class="sub">Biblioteca de referencias jurídicas vinculadas a expedientes.</div></div><button class="btn primary" data-action="new-source">＋ Añadir referencia</button></div>
+          <div class="notice">Referencias ficticias o pendientes de verificación. La demo no consulta bases oficiales ni confirma vigencia normativa.</div>
+          <div class="card"><div class="cardbody"><div data-source-list></div></div></div>
+        </section>
+
+        <section class="page" data-section="reports">
+          <div class="pagehead"><div><div class="eyebrow">PRODUCCIÓN JURÍDICA</div><h1>Informes y escritos</h1><div class="sub">Plantillas de trabajo para generar borradores de demostración.</div></div><button class="btn primary" data-action="new-report">＋ Nuevo documento</button></div>
+          <div class="grid quick" data-report-list></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="modalback" data-modal aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="ana-modal-title">
+      <div class="modalhead"><div><small data-modal-kicker>ANA LEGAL AI · DEMO</small><h3 id="ana-modal-title" data-modal-title>Detalle</h3></div><button class="btn" data-close-modal aria-label="Cerrar ventana">✕</button></div>
+      <div class="modalbody" data-modal-body></div>
+      <div class="modalfoot"><span class="sub" data-modal-footnote>Datos simulados · No constituye asesoramiento jurídico</span><div class="actions"><button class="btn" data-close-modal>Cancelar / cerrar</button><button class="btn primary" data-modal-save>Guardar cambios</button></div></div>
+    </div>
+  </div>
+  <div class="toast" data-toast role="status"></div>
+</section>
+
+
+  <script src="app.js" defer></script>
+</body>
+</html>
